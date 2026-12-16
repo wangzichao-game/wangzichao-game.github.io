@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>《Pragmata》· 战斗拆解 · 王梓潮作品集</title>
+<meta name="description" content="《Pragmata》战斗拆解：射击做减法、骇入做加法，两种玩法合在一起像在搓招。">
+<meta property="og:title" content="《Pragmata》· 战斗拆解 · 王梓潮作品集">
+<meta property="og:description" content="《Pragmata》战斗拆解：射击做减法、骇入做加法，两种玩法合在一起像在搓招。">
+<meta property="og:image" content="https://wangzichao-game.github.io/m/g_done.jpg">
+<meta property="og:url" content="https://wangzichao-game.github.io/pragmata.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="王梓潮 · 游戏策划作品集">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/docs.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="p-doc" id="top">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i>王梓潮<small>GAME DESIGN</small></a>
+    <nav aria-label="主导航">
+      <a class="mt" href="index.html#works" data-menu="m-works" aria-expanded="false">作品<i class="car" aria-hidden="true"></i></a>
+      <a class="mt" href="index.html#breakdowns" data-menu="m-docs" aria-expanded="false" aria-current="page">拆解与方案<i class="car" aria-hidden="true"></i></a>
+      <a href="index.html#about" data-sec="about">关于我</a>
+      <a href="pdf/resume.pdf" download="王梓潮_游戏策划简历.pdf" data-track="下载简历">简历</a>
+    </nav>
+  </div>
+  <div class="mega" id="m-works" hidden>
+    <div class="wrap mg-works">
+        <a class="mg-item" href="hunting.html"><img src="m/hv_cover.jpg" alt="" loading="lazy"><span><small>完整作品 · 主打</small><b>猎杀实验 · 体素版</b><span>4 周做完 5 关 3 个 Boss，能在线试玩</span></span></a>
+        <a class="mg-item" href="hunting-ue5.html"><img src="m/he_hunt.jpg" alt="" loading="lazy"><span><small>原型 Demo</small><b>猎杀实验 · UE5 原型</b><span>第一个虚幻项目，40 小时跑通核心规则</span></span></a>
+        <a class="mg-item" href="spotlight.html"><img src="m/gameplay_poster.jpg" alt="" loading="lazy"><span><small>第一次做的游戏</small><b>聚光灯：一起离开</b><span>TapTap 9.7 · 两天 26 个版本 · 网页能玩</span></span></a>
+      <a class="mg-all" href="index.html#works">在首页看三款游戏的成长线 →</a>
+    </div>
+  </div>
+  <div class="mega" id="m-docs" hidden>
+    <div class="wrap mg-docs">
+      <div><p class="mg-h">游戏拆解</p><a class="mg-link" href="cod4.html"><b>《使命召唤 4》序章</b><span>关卡节奏 · 不靠 UI 的引导</span></a><a class="mg-link" href="pragmata.html"><b>《Pragmata》</b><span>战斗系统 · 数值引导</span></a><a class="mg-link" href="metroid.html"><b>《Metroid》+ 手游改编案</b><span>空间锁钥 · 留存与商业化</span></a></div>
+      <div><p class="mg-h">策划方案</p><a class="mg-link" href="celebration.html"><b>《最后一次庆典》</b><span>序章任务 · 教学包装 · 叙事反转</span></a><a class="mg-link" href="plans.html"><b>三道门 · 衡价港 · 归墟镇</b><span>世界观与任务概念方案</span></a></div>
+      <a class="mg-all" href="index.html#breakdowns">在首页看每份的结论 →</a>
+    </div>
+  </div>
+  <i class="prog" aria-hidden="true"></i>
+</header>
+
+<main>
+<nav class="docnav" aria-label="拆解与方案">
+  <div class="wrap">
+    <a class="dn-back" href="index.html#breakdowns">← 首页</a>
+    <div class="dn-list"><span class="dn-g">拆解</span><a href="cod4.html">《使命召唤 4》序章</a><a href="pragmata.html" aria-current="page">《Pragmata》</a><a href="metroid.html">《Metroid》+ 手游改编案</a><span class="dn-g">方案</span><a href="celebration.html">《最后一次庆典》</a><a href="plans.html">三道门 · 衡价港 · 归墟镇</a></div>
+  </div>
+</nav>
+<div class="doc">
+<section class="project bdp t-prag" id="pragmata" aria-labelledby="pragmata-h">
+  
+  <div class="wrap">
+    <header class="cover sky">
+      <img class="cover-img" src="m/g_title.jpg" width="1268" height="712" alt="" decoding="async">
+      <div class="cover-shade" aria-hidden="true"></div>
+      <div class="cover-in">
+        <span class="cover-count">核心拆解 2 / 3</span>
+        <p class="eyebrow">战斗拆解 · 机制融合与数值引导</p>
+        <h2 id="pragmata-h"><span class="rise-t">《Pragmata》：披着射击外衣的动作游戏</span></h2>
+        <p class="summary">战斗由两部分组成：在右侧面板上划线“走格子”骇入敌人、挂上 debuff，再开枪终结。两种玩法单独拿出来都不算新，合在一起却像在搓招。我想拆的，就是这个 1 + 1 &gt; 2 是怎么做到的。</p>
+      </div>
+    </header>
+    <div class="cover-after"><dl class="meta"><div><dt>拆解范围</dt><dd>战斗界面、伤害数据、射击与骇入的分工、操作体验</dd></div><div><dt>方法</dt><dd>实机截图对比伤害数字，试玩版和正式版对照</dd></div><div><dt>时间</dt><dd>2025 年试玩版 / 2026 年正式版</dd></div><div><dt>体现</dt><dd><span class="pt">先尝到甜</span></dd></div></dl></div>
+    <div class="sec-grid">
+      <div class="sec-main">
+        <div class="case-head"><p>共 7 个大分支</p><button type="button" class="toggle-all" aria-expanded="false"><span>全部展开</span></button></div>
+        <div><div class="branches">
+<details class="br" id="pragmata-b00"><summary><span class="no">00</span><span class="ttl">基础介绍与拆解理由</span><span class="gist">卡普空没有去做传统的纯正 Gunplay，而是把 TPS 做成了自己最擅长的 ACT。</span><span class="sthumb"><img decoding="async" src="m/g_title.jpg" width="1268" height="712" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+<p>《Pragmata》是卡普空的全新 IP，一款科幻冒险游戏。故事发生在近未来的月球：穿宇航服的 Hugh Williams 和机器人少女 Diana，在被人工智能控制的月球设施里合作战斗、解谜，想办法回到地球。游戏于 2026 年 4 月 17 日全平台发售。</p>
+<figure class="shot "><img decoding="async" src="m/g_title.jpg" width="1268" height="712" alt="标题画面：Hugh 和 Diana。" loading="lazy" data-zoom><figcaption>标题画面：Hugh 和 Diana。</figcaption></figure>
+<p>表面上它是 TPS。但相比欧美大厂那种强调写实枪械后坐力与掩体对枪的纯正 Gunplay，卡普空最深厚的基因一直是动作游戏（ACT）的立回、资源管理与受击反馈。所以它以 TPS 的身份公布时格外引人注目。玩下来我的感受是：卡普空还是那个卡普空，《Pragmata》是一个披着 TPS 外衣的 ACT。</p>
+<p>大多数 TPS、FPS 最看重的是用枪战斗的整体感觉：枪械手感、射击手感、枪战玩法。《Pragmata》恰恰不是这样。它在给传统 Gunplay 做减法的同时，还要让一个线性游戏的战斗撑起十几个小时的流程。很多玩法在市场上已经被开发殆尽，它却用“1 + 1”的融合做出了“&gt; 2”的效果。这是我想研究的内核。</p>
+</div></details>
+<details class="br" id="pragmata-b01"><summary><span class="no">01</span><span class="ttl">战斗界面：四块区域，一个玩法</span><span class="gist">右侧那块划线区域，是整个战斗的核心。</span><span class="sthumb"><img decoding="async" src="m/g_done.jpg" width="900" height="505" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+<div class="table narrow" tabindex="0"><table><thead><tr><th>位置</th><th>内容</th></tr></thead><tbody><tr><td>右侧</td><td>骇入面板：划线走格子的区域</td></tr><tr><td>中心</td><td>敌人血条用黄色高亮；蓝色框是瞄准范围</td></tr><tr><td>左下</td><td>主角状态</td></tr><tr><td>右下</td><td>装备面板：武器轮盘、道具</td></tr></tbody></table></div>
+<p>这个界面表达的玩法是：在右侧面板上划线，从起点经过蓝色格子到达绿色格子，完成骇入，给敌人挂上 debuff；经过的蓝格越多，层数越高，伤害越高。然后开枪击杀。</p>
+<p>可以简单理解为：<b>划线走格子的 Gameplay（挂 debuff）+ Gunplay（击杀）</b>，一次 1 + 1 的玩法融合。</p>
+<figure class="shot "><img decoding="async" src="m/g_done.jpg" width="900" height="505" alt="骇入完成的瞬间。右侧是划线面板，右下是武器轮盘。" loading="lazy" data-zoom><figcaption>骇入完成的瞬间。右侧是划线面板，右下是武器轮盘。</figcaption></figure>
+</div></details>
+<details class="br pick-br" id="pragmata-b02" open data-quiet><summary><span class="no">02</span><span class="ttl"><em class="pick">推荐先看</em>伤害数据：22、114、154</span><span class="gist">骇入前后单发收益相差 5 倍以上。数值本身就在告诉玩家：去划线。</span><span class="sthumb"><img decoding="async" src="m/g_22.jpg" width="1000" height="562" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+<div class="gallery jf"><figure style="--ar:1.779" class="shot "><img decoding="async" src="m/g_22.jpg" width="1000" height="562" alt="还没骇入：手枪直击仅 22 点伤害（刮痧）。" loading="lazy" data-zoom><figcaption>还没骇入：手枪直击仅 22 点伤害（刮痧）。</figcaption></figure><figure style="--ar:1.779" class="shot "><img decoding="async" src="m/g_114.jpg" width="1000" height="562" alt="骇入之后：敌人血条挂上易伤 debuff，手枪单发伤害跃升至 114。" loading="lazy" data-zoom><figcaption>骇入之后：敌人血条挂上易伤 debuff，手枪单发伤害跃升至 114。</figcaption></figure><figure style="--ar:1.779" class="shot "><img decoding="async" src="m/g_154.jpg" width="1000" height="562" alt="破防后打中弱点：跳出红字暴击 154。" loading="lazy" data-zoom><figcaption>破防后打中弱点：跳出红字暴击 154。</figcaption></figure></div>
+<p>未骇入时，手枪打在敌人装甲上只有 <code>22</code> 点微弱伤害；而在右侧面板完成划线破防的瞬间，不仅直接结算一次 <code>114</code> 点骇入爆发，敌人黄色血条上方还会挂上易伤 debuff，此时手枪普通命中即达 <code>114</code> 点，精准命中弱点更是跳出红字 <code>154</code> 点。</p>
+<p><code>22</code> 对 <code>114 / 154</code>，超过 5 倍的单发伤害差直接用底层数值完成了行为引导——不需要弹窗教程催促，玩家只要开过两枪，身体就会本能地优先去走格子破防。</p>
+</div></details>
+<details class="br" id="pragmata-b03"><summary><span class="no">03</span><span class="ttl">射击做减法</span><span class="gist">一套系统里有两种玩法，要避免操作焦虑，就得给其中一个做减法。卡普空减的是射击的操作负担。</span><span class="sthumb"><img decoding="async" src="m/g_aim.jpg" width="1268" height="712" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+
+<div class="subs flat"><section class="ss"><header class="ss-h"><span class="sn">3.1</span><h4 class="ss-t">瞄准框和受击范围都放大了</h4><p class="sg">这和传统 Gunplay 的设计逻辑完全相反。</p></header><div class="ss-body"><p>蓝色瞄准框的范围偏大，敌人的受击范围也偏大。传统射击游戏追求精准，靠精准拉开玩家水平；这里反过来降低了射击的门槛，让玩家把注意力留给右边的面板。</p>
+<figure class="shot "><img decoding="async" src="m/g_aim.jpg" width="1268" height="712" alt="偏大的瞄准框和受击范围。" loading="lazy" data-zoom><figcaption>偏大的瞄准框和受击范围。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">3.2</span><h4 class="ss-t">但精准射击仍然有回报</h4><p class="sg">打中弱点是红字 154，高于普通的 114。</p></header><div class="ss-body"><p>减法没有减到底。爆头、打弱点这种精确瞄准带来的正向收益被保留了下来，伤害用红色数字表达。整体弱化了 Gunplay 的瞄准压力，但还留着它的可玩性。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">3.3</span><h4 class="ss-t">为什么常驻武器是 6 发的手枪</h4><p class="sg">子弹无限，所以枪的机能必须降下来：一整个弹匣才勉强抵得上骇入后的一枪。</p></header><div class="ss-body"><p>看右下角的武器轮盘：除了左右两把特殊武器，常驻武器只有弹匣内 6/6 的限制。打完换弹需要时间，但不限制弹匣数量，等于告诉玩家：子弹是无限的。</p>
+<p>为什么是 6 发？为什么是射速不快的手枪？正因为子弹无限，必须降低枪械的机能。6 × 22 = 132，一整个弹匣再加上换弹时间，才勉强抵得上一枪打在被骇入的敌人身上（114）。它无时无刻不在提醒玩家：划线才是重点。</p>
+<figure class="shot "><img decoding="async" src="m/g_ammo.jpg" width="1268" height="712" alt="右下角的武器轮盘：常驻手枪只有弹匣 6 发的限制，备弹不限。" loading="lazy" data-zoom><figcaption>右下角的武器轮盘：常驻手枪只有弹匣 6 发的限制，备弹不限。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">3.4</span><h4 class="ss-t">结论：枪变成了触发器</h4><p class="sg">不同的武器，就是不同的触发效果。射击约等于 ACT 里的“平 A”。</p></header><div class="ss-body"><p>Gunplay 做了大量减法，只保留爆头、换弹这些基本功能，降低了机能。枪被真正做成了一个触发器：多种武器代表多种触发效果，主要作用是把 debuff 打出去。如果不走格子，枪就像一把没有伤害的玩具；懂了走格子，瞄准射击就降成了纯粹的工具，可以直接看作 ACT 里的平 A。</p></div></section></div>
+</div></details>
+<details class="br" id="pragmata-b04"><summary><span class="no">04</span><span class="ttl">骇入做加法</span><span class="gist">射击上减掉的功能性，被一格一格加回到了划线面板里。</span><span class="sthumb"><img decoding="async" src="m/g_yellow.jpg" width="900" height="505" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+
+<div class="subs flat"><section class="ss"><header class="ss-h"><span class="sn">4.1</span><h4 class="ss-t">蓝格：路线越长，层数越高</h4><p class="sg">划线经过的蓝格越多，debuff 层数越高，伤害越高。</p></header><div class="ss-body"><p>这是最基础的规则。玩家要在“划短线、快点完成”和“多绕几格、伤害更高”之间做选择，而敌人不会站着等你。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">4.2</span><h4 class="ss-t">黄格：放进面板里的手雷</h4><p class="sg">经过它会给敌人加破甲和额外伤害，但有使用次数，要留给强敌和 Boss。</p></header><div class="ss-body"><p>面板里会出现黄色的增益格。划线路径经过它，会给敌人加上破甲效果，造成额外伤害。</p>
+<p>黄格有使用数量限制，需要在合适的时候用，比如高难度敌人或 Boss 战，所以路线怎么选就很重要。</p>
+<p>它的作用其实就类似 Gunplay 里的手雷：一种有限的、关键时刻才用的资源。卡普空把它从射击里拿出来，放进了划线玩法中。</p>
+<figure class="shot "><img decoding="async" src="m/g_yellow.jpg" width="900" height="505" alt="面板里的黄色增益格。" loading="lazy" data-zoom><figcaption>面板里的黄色增益格。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">4.3</span><h4 class="ss-t">灰格：不能走</h4><p class="sg">经过灰格，骇入直接失败。</p></header><div class="ss-body"><p>灰格是禁止通行的格子，经过就算破解失败。它给面板加上了“墙”，让路线选择有了约束，也让每一次面板布局都不一样。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">4.4</span><h4 class="ss-t">群体骇入 + 霰弹枪</h4><p class="sg">一次骇入一群敌人，再换霰弹枪大范围清场：合理的操作逻辑，1 + 1 &gt; 2 的样子。</p></header><div class="ss-body"><p>有一类增益格能让骇入变成群体效果，同时给周围的敌人挂上 debuff。这时从轮盘里切出霰弹枪，大范围造成伤害。划线决定“给谁上什么状态”，武器决定“怎么把状态打出去”，两者搭配起来，就是一套合理的操作逻辑。</p>
+<div class="gallery jf"><figure style="--ar:1.781" class="shot "><img decoding="async" src="m/g_groupcell.jpg" width="1268" height="712" alt="划线面板里的群体骇入增益格。" loading="lazy" data-zoom><figcaption>划线面板里的群体骇入增益格。</figcaption></figure><figure style="--ar:1.782" class="shot "><img decoding="async" src="m/g_group.jpg" width="900" height="505" alt="群体骇入：多个敌人同时被挂上状态。" loading="lazy" data-zoom><figcaption>群体骇入：多个敌人同时被挂上状态。</figcaption></figure><figure style="--ar:1.782" class="shot "><img decoding="async" src="m/g_shotgun.jpg" width="900" height="505" alt="接着切霰弹枪清场。" loading="lazy" data-zoom><figcaption>接着切霰弹枪清场。</figcaption></figure></div></div></section></div>
+</div></details>
+<details class="br pick-br" id="pragmata-b05" open data-quiet><summary><span class="no">05</span><span class="ttl"><em class="pick">推荐先看</em>为什么玩起来像 ACT</span><span class="gist">右边的格子就是出招表，而且是一份看得见、每次都不一样的出招表。</span><span class="sthumb"><img decoding="async" src="m/g_burst.jpg" width="900" height="505" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+
+<div class="subs flat"><section class="ss"><header class="ss-h"><span class="sn">5.1</span><h4 class="ss-t">单拿出来，两样都不新</h4><p class="sg">划线走格子在益智小游戏里很常见；如果只做普通射击又容易平庸。</p></header><div class="ss-body"><p>整理一下就是：挂 buff，然后开枪触发 buff，击杀。用不同的 buff 处理不同的敌人，或者挂上 buff，用不同的武器处理对应的情况。</p>
+<p>不管是 Gunplay 还是划线，单独拿出来都不算有趣，特别是划线走格子，在很多益智小游戏里都有，并不惊艳。那为什么合在一起，玩起来像动作游戏？</p></div></section><section class="ss"><header class="ss-h"><span class="sn">5.2</span><h4 class="ss-t">可视化的出招表</h4><p class="sg">动作游戏要背出招表；这里出招表直接摆在屏幕上，而且每次随机。</p></header><div class="ss-body"><p>什么是动作游戏？面对场上不同的敌人、不同的情况，用合理的连招打出伤害。</p>
+<p>在《Pragmata》里，搓招的过程就是划线。划线面板完全可视化，能看见；而且布局随机，避免了 ACT 连招背熟之后，战斗重复带来的无聊。相比动作游戏要先背招式的门槛，“射击触发 + 可视化的连招表”入门要低得多。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">5.3</span><h4 class="ss-t">同时做三件事</h4><p class="sg">一边躲，一边瞄，一边划线。划线本身不难，难的是同时。</p></header><div class="ss-body"><p>划线并没有难度。但如果你要一边躲避敌人、一边瞄准、一边划线，还要同时做出反馈，这就足以做到 1 + 1 &gt; 2。到这里，它的战斗逻辑已经脱离了 TPS 的 Gunplay，是彻头彻尾的动作游戏。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">5.4</span><h4 class="ss-t">闪避不打断划线，完美闪避进入时停</h4><p class="sg">躲避的同时继续“搓招”，鼓励玩家多闪避。</p></header><div class="ss-body"><p>闪避不会打断划线的进度；完美闪避还会进入时间停止。这两条规则把“躲”和“搓”连在了一起：玩家不用在躲避和进攻之间二选一，战斗节奏因此很快。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">5.5</span><h4 class="ss-t">大招：攒能量，全屏控制</h4><p class="sg">左下角的能量条攒满后，可以全屏控制敌人并挂上 debuff。</p></header><div class="ss-body"><p>在战斗中积累左下角的能量条，可以释放大招，对全屏的敌人造成控制并挂上 debuff。这也是动作游戏里很熟悉的结构：攒资源，换一次爆发。</p>
+<figure class="shot "><img decoding="async" src="m/g_burst.jpg" width="900" height="505" alt="释放大招。" loading="lazy" data-zoom><figcaption>释放大招。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">5.6</span><h4 class="ss-t">一枪不开，也能通关</h4><p class="sg">试玩版里，我打出过一局完全没开枪的战斗。</p></header><div class="ss-body"><p>2025 年玩试玩版时，我打出过一枪未开、纯靠走格子的 buff 和环境 QTE 通关的局。这足以说明，枪械瞄准在这里不再是主菜，而是完成“解谜逻辑”的一环。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">5.7</span><h4 class="ss-t">机制反问：为什么玩家不能躲在最远处安全“站桩划线”？</h4><p class="sg">如果能贴墙角慢悠悠走格子，它就会退化成回合制解谜；必须靠中近距锁定与闪避时停把玩家逼进立回圈。</p></header><div class="ss-body"><p>一个很自然的系统反问是：既然划线收益是普通射击的 5 倍以上，玩家为什么不直接缩在场地最远端安全站桩划线？卡普空在这里埋了三层空间与节奏制约：</p>
+<ol class="beats"><li><b>骇入锁定距离与准星保持限制</b><span>蓝色瞄准框必须在中近距离且持续框住目标才能激活并维持右侧划线面板，拉远或丢失视野会导致面板中断；</span></li><li><b>高侵略性突进 AI</b><span>月球机兵具备高频冲刺与远程飞弹压制，逼迫玩家在划线中途必须频繁横向位移；</span></li><li><b>“完美闪避进入时停”的正向诱惑</b><span>因为完美闪避不仅不打断当前划线进度，还会直接赠送一段宝贵的子弹时间（让玩家从容绕过灰格、吃满蓝格与黄格），系统用最高收益把玩家主动吸进了贴身立回的危险区。</span></li></ol></div></section></div>
+</div></details>
+<details class="br" id="pragmata-b06"><summary><span class="no">06</span><span class="ttl">结语：把“搓招前摇”拆成双线程并行的 ACT</span><span class="gist">即时制的空间立回，回合制的面板博弈，合在一起就是无需背表的动作爽感。</span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+<p>从系统策划的角度看，《Pragmata》最聪明的地方在于：<b>它把传统动作游戏里需要死记硬背的“搓招输入窗口（前摇）”，拆解成了“左摇杆空间走位闪避 + 右侧面板划线解谜”的双线程异步并行操作。</b></p>
+<p>如果开个玩笑，它甚至像一款“伪装成即时射击的回合制格斗游戏”——骇入挂 debuff 等于攒段搓招，闪避不打断划线进度则让“躲”和“蓄”无缝衔接，最后的开枪只是按下确认键完成收割。卡普空没有硬去和欧美厂商拼写实枪感，而是把枪械降维成触发器，在射击外壳下跑通了一套独属于自己的动作立回闭环。</p>
+</div></details>
+</div></div>
+        <nav class="next-bd" aria-label="下一份"><a class="nb next more-link" href="metroid.html"><span class="nb-txt"><small>下一份 · 核心拆解 3 / 3</small><b>《Metroid》拆解 + 手游改编案</b><em>10 个分支 · 通读约 16 分钟</em></span><i aria-hidden="true">→</i></a></nav>
+      </div>
+      <aside class="rail" aria-label="本节目录"><p class="rail-h">本节目录</p><ol><li><a href="#pragmata-b00" data-rail="pragmata-b00"><i>00</i><span>基础介绍与拆解理由</span></a></li><li><a href="#pragmata-b01" data-rail="pragmata-b01"><i>01</i><span>战斗界面：四块区域，一个玩法</span></a></li><li><a href="#pragmata-b02" data-rail="pragmata-b02"><i>02</i><span>伤害数据：22、114、154</span></a></li><li><a href="#pragmata-b03" data-rail="pragmata-b03"><i>03</i><span>射击做减法</span></a></li><li><a href="#pragmata-b04" data-rail="pragmata-b04"><i>04</i><span>骇入做加法</span></a></li><li><a href="#pragmata-b05" data-rail="pragmata-b05"><i>05</i><span>为什么玩起来像 ACT</span></a></li><li><a href="#pragmata-b06" data-rail="pragmata-b06"><i>06</i><span>结语：把“搓招前摇”拆成双线程并行的 ACT</span></a></li></ol></aside>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="credit">《猎杀实验》体素版的代码基本由 AI（Claude、Codex）写，概念图、三维底模和部分音效由 AI 生成；UE5 原型的蓝图、界面与关卡由 AI（Claude）协作实现，模型、材质和音效由 AI 工具生成；《聚光灯》的程序由 AI（Codex）实现，插画、纹理和宣传图由 AI 生成，音乐和音效由程序合成。玩法、规则和每一版留什么、改什么，是我定的。《使命召唤 4》《Pragmata》《Metroid》等游戏的截图版权归各自所有者，仅用于分析。</p>
+    <span>王梓潮 · 游戏策划作品集 · 2026</span>
+    <span class="f-mail">联系：<a href="mailto:969963760@qq.com">969963760@qq.com</a><button type="button" class="copy" data-copy="969963760@qq.com">复制邮箱</button></span>
+    <span><a href="index.html#works">作品</a> · <a href="index.html#breakdowns">拆解与方案</a> · <a href="about.html">关于我</a> · <a href="#top">回到顶部 ↑</a></span>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script src="assets/docs.js"></script>
+</body>
+</html>

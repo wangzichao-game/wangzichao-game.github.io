@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>《使命召唤 4》序章 · 关卡拆解 · 王梓潮作品集</title>
+<meta name="description" content="《使命召唤 4：现代战争》「新人报到」「不留活口」两关的关卡拆解，含逃生段的容错优化方案。">
+<meta property="og:title" content="《使命召唤 4》序章 · 关卡拆解 · 王梓潮作品集">
+<meta property="og:description" content="《使命召唤 4：现代战争》「新人报到」「不留活口」两关的关卡拆解，含逃生段的容错优化方案。">
+<meta property="og:image" content="https://wangzichao-game.github.io/m/c_cigar.jpg">
+<meta property="og:url" content="https://wangzichao-game.github.io/cod4.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="王梓潮 · 游戏策划作品集">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/docs.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="p-doc" id="top">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i>王梓潮<small>GAME DESIGN</small></a>
+    <nav aria-label="主导航">
+      <a class="mt" href="index.html#works" data-menu="m-works" aria-expanded="false">作品<i class="car" aria-hidden="true"></i></a>
+      <a class="mt" href="index.html#breakdowns" data-menu="m-docs" aria-expanded="false" aria-current="page">拆解与方案<i class="car" aria-hidden="true"></i></a>
+      <a href="index.html#about" data-sec="about">关于我</a>
+      <a href="pdf/resume.pdf" download="王梓潮_游戏策划简历.pdf" data-track="下载简历">简历</a>
+    </nav>
+  </div>
+  <div class="mega" id="m-works" hidden>
+    <div class="wrap mg-works">
+        <a class="mg-item" href="hunting.html"><img src="m/hv_cover.jpg" alt="" loading="lazy"><span><small>完整作品 · 主打</small><b>猎杀实验 · 体素版</b><span>4 周做完 5 关 3 个 Boss，能在线试玩</span></span></a>
+        <a class="mg-item" href="hunting-ue5.html"><img src="m/he_hunt.jpg" alt="" loading="lazy"><span><small>原型 Demo</small><b>猎杀实验 · UE5 原型</b><span>第一个虚幻项目，40 小时跑通核心规则</span></span></a>
+        <a class="mg-item" href="spotlight.html"><img src="m/gameplay_poster.jpg" alt="" loading="lazy"><span><small>第一次做的游戏</small><b>聚光灯：一起离开</b><span>TapTap 9.7 · 两天 26 个版本 · 网页能玩</span></span></a>
+      <a class="mg-all" href="index.html#works">在首页看三款游戏的成长线 →</a>
+    </div>
+  </div>
+  <div class="mega" id="m-docs" hidden>
+    <div class="wrap mg-docs">
+      <div><p class="mg-h">游戏拆解</p><a class="mg-link" href="cod4.html"><b>《使命召唤 4》序章</b><span>关卡节奏 · 不靠 UI 的引导</span></a><a class="mg-link" href="pragmata.html"><b>《Pragmata》</b><span>战斗系统 · 数值引导</span></a><a class="mg-link" href="metroid.html"><b>《Metroid》+ 手游改编案</b><span>空间锁钥 · 留存与商业化</span></a></div>
+      <div><p class="mg-h">策划方案</p><a class="mg-link" href="celebration.html"><b>《最后一次庆典》</b><span>序章任务 · 教学包装 · 叙事反转</span></a><a class="mg-link" href="plans.html"><b>三道门 · 衡价港 · 归墟镇</b><span>世界观与任务概念方案</span></a></div>
+      <a class="mg-all" href="index.html#breakdowns">在首页看每份的结论 →</a>
+    </div>
+  </div>
+  <i class="prog" aria-hidden="true"></i>
+</header>
+
+<main>
+<nav class="docnav" aria-label="拆解与方案">
+  <div class="wrap">
+    <a class="dn-back" href="index.html#breakdowns">← 首页</a>
+    <div class="dn-list"><span class="dn-g">拆解</span><a href="cod4.html" aria-current="page">《使命召唤 4》序章</a><a href="pragmata.html">《Pragmata》</a><a href="metroid.html">《Metroid》+ 手游改编案</a><span class="dn-g">方案</span><a href="celebration.html">《最后一次庆典》</a><a href="plans.html">三道门 · 衡价港 · 归墟镇</a></div>
+  </div>
+</nav>
+<div class="doc">
+<section class="project bdp t-cod4" id="cod4" aria-labelledby="cod4-h">
+  
+  <div class="wrap">
+    <header class="cover dark">
+      <img class="cover-img" src="m/c_cigar.jpg" width="1000" height="564" alt="" decoding="async">
+      <div class="cover-shade" aria-hidden="true"></div>
+      <div class="cover-in">
+        <span class="cover-count">核心拆解 1 / 3</span>
+        <p class="eyebrow">关卡拆解 · 线性叙事与引导</p>
+        <h2 id="cod4-h"><span class="rise-t">《使命召唤 4：现代战争》序章</span></h2>
+        <p class="summary">「新人报到」和「不留活口」两关，大约 20 分钟。它教会了移动、射击、近战、投掷和破门，同时让玩家从被嘲笑的菜鸟，变成普莱斯扔掉枪也要拉上直升机的战友（情绪塑造）。</p>
+      </div>
+    </header>
+    <div class="cover-after"><dl class="meta"><div><dt>拆解范围</dt><dd>训练关「新人报到」+ 货轮关「不留活口」（2016 重制版）</dd></div><div><dt>关注点</dt><dd>教学包装、无 UI 引导方式、节奏变奏、角色塑造</dd></div><div><dt>产出</dt><dd>四阶段拆解、角色与情绪高光分析、逃生段容错优化方案</dd></div><div><dt>体现</dt><dd><span class="pt">先尝到甜</span><span class="pt">情绪的条件</span></dd></div></dl></div>
+    <div class="sec-grid">
+      <div class="sec-main">
+        <div class="case-head"><p>共 8 个大分支</p><button type="button" class="toggle-all" aria-expanded="false"><span>全部展开</span></button></div>
+        <div><div class="branches">
+<details class="br pick-br" id="cod4-b00" open data-quiet><summary><span class="no">00</span><span class="ttl"><em class="pick">推荐先看</em>为什么拆这两关</span><span class="gist">线性游戏拿自由度换沉浸感。这两关在 20 分钟里同时完成了两条线：功能教学和情绪绑定。</span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+<p>《使命召唤 4》是我接触的第一款单机游戏，也是我的启蒙作。那时我什么都不懂，只知道自己不光在玩游戏，还体验了一段不一样的“人生”：我有了战友，体验到了战友情，拯救了世界。从那以后，我进游戏不再只是为了开枪，而是想知道后面的故事。对我来说，游戏从商品变成了作品。现在我用策划的眼光重新玩一遍，从第一关的教学开始，就能判断它是一款好游戏。</p>
+<p>线性游戏和开放世界、沙盒游戏不同：引导强，节奏可控，叙事集中，关卡能打磨得很细，学习成本也低。代价是牺牲一部分自由度和探索空间，换来的是沉浸感。使命召唤系列的 PVE 几乎就是“电影化叙事”的代名词。</p>
+<p>序章这两关要同时完成两条线：</p>
+<ul class="plain"><li><b>功能教学</b>：移动、射击、切枪、近战、投掷、破门，全部考核一遍。</li><li><b>情绪绑定</b>：主角从“被轻视的新人”到“被认可的战友”，再到“生死相托的兄弟”。普莱斯最后的救援，定下了整个《现代战争》系列以 141 特遣队羁绊为核心的基调。</li></ul>
+<p>教学被包装进了序章本身。第一关叫「新人报到」：对主角是第一天报到，对玩家也是。所以不会出现“先上一节单独的教学课，再进入正式游戏”的割裂。</p>
+<h4>四个阶段一览</h4>
+<div class="loopwrap"><ol class="loop flow"><li><span><i>1</i>靶场训练（安全）</span></li><li><span><i>2</i>模拟实战的 CQB（安全）</span></li><li><span><i>3</i>货轮潜入（危险）</span></li><li><span><i>4</i>极限逃生（危险）</span></li></ol></div>
+<figure class="shot  wide"><img decoding="async" src="m/c_goal.jpg" width="1267" height="482" alt="我整理的序章关卡设计目的：四个阶段，从安全到危险。" loading="lazy" data-zoom><figcaption>我整理的序章关卡设计目的：四个阶段，从安全到危险。</figcaption></figure>
+<div class="table" tabindex="0"><table><thead><tr><th>阶段</th><th>玩家在做什么</th><th>设计重点</th></tr></thead><tbody><tr><td class="k">一 安全训练</td><td>靶场拿枪、切枪、近战，路上做可选训练</td><td>教学交给一个看不起你的教官；HUD 压到最少</td></tr><tr><td class="k">二 实战验证</td><td>CQB 训练室：索降、清房、闪光弹、冲线计时</td><td>成绩 = 评价 = 难度推荐，引爆前面攒下的不服气</td></tr><tr><td class="k">三 机制应用</td><td>暴风雨夜机降货轮，跟随小队清剿、破门</td><td>强制跟随被包装成“服从命令”；学过的东西在实战里再用一次</td></tr><tr><td class="k">四 机制剥夺</td><td>货轮沉没，不能开火地逃命，最后一跳</td><td>收走刚学会的一切；普莱斯扔掉枪救人</td></tr></tbody></table></div>
+</div></details>
+<details class="br" id="cod4-b01"><summary><span class="no">01</span><span class="ttl">阶段一 · 营地教学：基础机制校验</span><span class="gist">没有弹窗教程。教学由一个看不起你的教官完成，知识点和人设一起立住。</span><span class="sthumb"><img decoding="async" src="m/c_brief0.jpg" width="1266" height="714" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+
+<div class="subs flat"><section class="ss"><header class="ss-h"><span class="sn">1.1</span><h4 class="ss-t">加载时间里的战术简报</h4><p class="sg">加载躲不掉，就用它讲故事：好消息之后，坏消息是“来了个新人”。</p></header><div class="ss-body"><p>加载是技术上必须存在的环节。COD 用一段战术简报把这段空档填上：画面从大地图一路缩小到具体位置，播报结束后，定位动画直接过渡进游戏。玩家没有“在等加载”的感觉，节奏没有断；地图逐步缩小，还顺便帮玩家建立了地理认知。汇报加图文的形式，也符合军事题材的世界观。</p>
+<p>简报的台词有一个转折：这是普通的一天，世界上仍有极端分子在制造战乱；坏消息是，队里来了个菜鸟，叫“肥皂”。</p>
+<p>“新人的到来是坏消息”，这句话就是玩家进入故事的起点。玩家会想证明给长官看：我不是坏消息。</p>
+<div class="gallery jf"><figure style="--ar:1.773" class="shot "><img decoding="async" src="m/c_brief0.jpg" width="1266" height="714" alt="战术简报开场：卫星地图配夜视画面，先交代世界局势。" loading="lazy" data-zoom><figcaption>战术简报开场：卫星地图配夜视画面，先交代世界局势。</figcaption></figure><figure style="--ar:1.772" class="shot "><img decoding="async" src="m/c_002.jpg" width="900" height="508" alt="简报从大地图一路定位到“肥皂”所在的训练营。" loading="lazy" data-zoom><figcaption>简报从大地图一路定位到“肥皂”所在的训练营。</figcaption></figure></div></div></section><section class="ss"><header class="ss-h"><span class="sn">1.2</span><h4 class="ss-t">枪要自己拿，切枪要亲手切</h4><p class="sg">系统检测输入，教官站在高台上，用对讲机说出那句“换手枪永远比换弹匣快”。</p></header><div class="ss-body"><p>武器不随角色出生。作为教学关，主武器和副武器都要主角自己去拿。</p>
+<ul class="plain"><li><b>切枪</b>：系统强制检测切枪输入。玩家有点疑惑地切来切去，完成任务之后，盖兹站在明显高你一等的高台上，用对讲机告诉你：「换手枪永远比换弹匣快。」</li><li><b>近战</b>：让你用近战键去“切西瓜”。切完他补一句：「你真是个切西瓜的高手。」与其说是夸，不如说是对菜鸟的吐槽。</li></ul>
+<p>这是一次“反传统 UI 教学”：没有完全依赖系统提示框，而是 NPC 的语音配合玩家的输入校验。玩家练出了副武器的肌肉记忆，盖兹“老练的战术教官”这个人设也同时立住了。后来很多 FPS 的教学里，都能听到这句话的变体。</p>
+<p>对我来说，这句话是小时候的朋友盖兹告诉我的。一个 NPC 能被玩家记成“朋友”，就是因为他是在教你做事的时候被认识的。</p>
+<figure class="shot "><img decoding="async" src="m/c_004.jpg" width="900" height="508" alt="室内靶场。武器要自己走过去拿。" loading="lazy" data-zoom><figcaption>室内靶场。武器要自己走过去拿。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">1.3</span><h4 class="ss-t">HUD 只留必要信息</h4><p class="sg">引导放进 NPC 的台词里：玩家盯着人，而不是盯着屏幕角落。</p></header><div class="ss-body"><p>线性游戏是强引导，但这一关在形式上把 HUD 压到了最少：除了子弹数和地图方位，几乎没有别的显示。开局时左下角闪过主角的基本信息（模拟部队档案），然后就消失了。去 CQB 训练室的路上，非必要时也没有 UI。</p>
+<p>沉浸感很大程度来自玩家能专注在游戏内容上。HUD 和各种提示虽然必要，但会抢注意力。COD 把引导放进了 NPC 和环境里：与其让玩家抬头看提示，不如让他听队友说话。沉浸感保住了，玩家和 NPC 的羁绊也在加深。</p>
+<p>代价是台词的质量必须很高。HUD 少了，台词就成了玩家判断方向的主要依据，还要配合画面，快速把人设立起来。</p>
+<figure class="shot "><img decoding="async" src="m/c_gaz.jpg" width="1266" height="714" alt="开局左下角闪过部队档案：“初到新兵”，第 1 天，“肥皂”麦克塔维什中士。盖兹：「你好啊，哥们儿。桌上有把步枪，去拿起来。」" loading="lazy" data-zoom><figcaption>开局左下角闪过部队档案：“初到新兵”，第 1 天，“肥皂”麦克塔维什中士。盖兹：「你好啊，哥们儿。桌上有把步枪，去拿起来。」</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">1.4</span><h4 class="ss-t">推开门：坦克和军营</h4><p class="sg">从昏暗的室内靶场走出去，一辆坦克贴着你的脸开过。</p></header><div class="ss-body"><p>刚入伍的人（也就是玩家）都会想象军营是什么样子、什么是钢铁洪流。推开半掩的门，迎面是近距离开过的坦克，震动让屏幕和玩家的心跳一起颤。外面刺眼的阳光，和室内训练场的黑暗形成对比。</p>
+<p>去见普莱斯的路上要穿过一段军营：跑步操练的队伍、训练场里的士兵。这段路没有任务，但“初入军营”的氛围在这里交代完了。</p>
+<figure class="shot "><img decoding="async" src="m/c_005.jpg" width="900" height="507" alt="训练场外的军营。" loading="lazy" data-zoom><figcaption>训练场外的军营。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">1.5</span><h4 class="ss-t">路上的可选训练</h4><p class="sg">先让玩家去做，再告诉他为什么不行。</p></header><div class="ss-body"><p>即使是线性游戏，也没有做成全封闭。主线不变的前提下，路上有几个可选的训练（完成条件各不相同），在强绑定的流程里多了一点可玩性。</p>
+<ul class="plain"><li><b>移动训练</b>：教官站在高处拿着大喇叭喊：「肥皂女士来了？女士们，站成一排，准备开始咯。」</li><li><b>爆炸物训练</b>：教官故意让你用榴弹发射器打很近的墙。你照做了，他说：「没爆炸是吧？」榴弹有引爆的安全距离，这是给玩家的知识点；都进特种部队训练了还不知道，这是在逗新兵。</li></ul>
+<p>我觉得这是很有意思的教学方式：与其直接告诉玩家“这样不行”，不如先让他做，再告诉他为什么不行。印象更深，军队的氛围也出来了。每个教官的语气里都带着对新人的不屑，这份不屑会在下一阶段被回收。</p>
+<div class="gallery jf"><figure style="--ar:1.775" class="shot "><img decoding="async" src="m/c_run.jpg" width="1280" height="721" alt="移动训练。马克：「快看……肥皂女士有幸大驾光临！」" loading="lazy" data-zoom><figcaption>移动训练。马克：「快看……肥皂女士有幸大驾光临！」</figcaption></figure><figure style="--ar:1.773" class="shot "><img decoding="async" src="m/c_grenade.jpg" width="1266" height="714" alt="爆炸物训练。纽卡瑟尔中士：「众所周知，所有榴弹发射器都有最小安全距离。」" loading="lazy" data-zoom><figcaption>爆炸物训练。纽卡瑟尔中士：「众所周知，所有榴弹发射器都有最小安全距离。」</figcaption></figure></div></div></section></div>
+</div></details>
+<details class="br" id="cod4-b02"><summary><span class="no">02</span><span class="ttl">阶段二 · CQB 计时考核：核心战斗验证</span><span class="gist">一块计时器，把前面攒下的不服气引爆。成绩同时决定了长官的评价和难度推荐。</span><span class="sthumb"><img decoding="async" src="m/c_008.jpg" width="900" height="508" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+
+<div class="subs flat"><section class="ss"><header class="ss-h"><span class="sn">2.1</span><h4 class="ss-t">初见普莱斯：先看见，再被介绍</h4><p class="sg">一群人都戴着面罩，只有他没戴。他看了你一眼，嘲讽了你的名字。</p></header><div class="ss-body"><p>门口的人看到你，把仓库的门推开：把你展示在普莱斯面前，也把普莱斯展示在玩家面前。在这么严肃的地方，一群戴着面罩、装备精良的人围着他，而他没戴面罩，大胡子，特征鲜明。</p>
+<p>他扫了你一眼：「肥皂？什么鬼名字。」然后就不再看你，转头跟旁边的人说话，指了指楼上，让你等下跟他们一起去做室内 CQB 训练。</p>
+<p>对角色做区别设定，比直接告诉玩家“他很特别”更有冲击力。有名字、有辨识度的 NPC 能帮玩家很快理解这个世界，也更好记。到这里，整个序章对菜鸟的不屑到了顶点。</p>
+<figure class="shot "><img decoding="async" src="m/c_008.jpg" width="900" height="508" alt="被围在中间、没戴面罩的那个人，就是普莱斯。" loading="lazy" data-zoom><figcaption>被围在中间、没戴面罩的那个人，就是普莱斯。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">2.2</span><h4 class="ss-t">小黑板：还没考，好胜心已经起来了</h4><p class="sg">拿枪的地方挂着这间训练室的成绩排名。</p></header><div class="ss-body"><p>爬上楼梯去拿枪和子弹，旁边有一块小黑板，写着这间训练室的成绩排名。</p>
+<p>它不是强制提示，没有任何 UI 告诉你“去破纪录”，但玩家看到了就会想上榜。它也是丰富世界的一笔：这间训练室有很多人考过，你只是其中一个。这是《现代战争》里很经典的一个小设计。</p>
+<figure class="shot "><img decoding="async" src="m/c_board.jpg" width="1000" height="520" alt="黑板上的名字和成绩。" loading="lazy" data-zoom><figcaption>黑板上的名字和成绩。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">2.3</span><h4 class="ss-t">计时开始之后</h4><p class="sg">索降、跑图、清房、闪光弹、冲线。耳麦里的声音越来越大。</p></header><div class="ss-body"><ol class="beats"><li><b>准备</b><span>领取枪械和闪光弹，到二楼索降点，等耳麦里的指令。</span></li><li><b>起点</b><span>耳麦里喊 go go go。滑下绳索，计时器启动。</span></li><li><b>跑图</b><span>队友的语音一路指挥：下楼，快，扔闪光弹，快！</span></li><li><b>清房</b><span>定点射击靶子。漏掉一个会被吼：「你漏了一个！房间没有清理干净。」</span></li><li><b>破门</b><span>把闪光弹扔过门，再冲进去。</span></li><li><b>终点</b><span>冲向终点，越过线，停表。</span></li></ol>
+<p>计时器的压迫感、耳麦里的大声命令、越来越响的指挥，会让人把冲刺键按到底。这一段把前面所有的教学（移动、射击、切枪、投掷）在压力下串了一遍。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">2.4</span><h4 class="ss-t">成绩结算：评价和难度推荐合在一起</h4><p class="sg">判定节点：快了被夸，慢了被骂，都可以再来一次。</p></header><div class="ss-body"><div class="table" tabindex="0"><table><thead><tr><th>分支</th><th>条件</th><th>普莱斯的反应</th><th>结果</th></tr></thead><tbody><tr><td class="k">A</td><td>用时短</td><td>「你是这个房间的新纪录。干得好，过来听任务简报。」</td><td>推荐较高难度；可以去货轮，也可以再试</td></tr><tr><td class="k">B</td><td>用时长</td><td>嘲讽：还不够，果然是个菜鸟，再来一次</td><td>推荐较低难度；可以去货轮，也可以再试</td></tr></tbody></table></div>
+<p>中间档也有台词：成绩太差会听到“素质太低，再试一次”；中规中矩时会补一句“速度很快，但缺乏细节，可以再试一次”。重复挑战，每次都有语音反馈。</p>
+<p>难度选择通常是一个冷冰冰的菜单。这里它成了考核的结果：数据给出的推荐，玩家更容易认同；线性游戏也借此避开了不合适的难度曲线。因为前面一直在减少 HUD，玩家已经习惯从台词里找信息，所以这里靠台词来结束关卡，也不会有断层。</p>
+<div class="gallery jf"><figure style="--ar:1.772" class="shot "><img decoding="async" src="m/c_010.jpg" width="900" height="508" alt="结算：你的用时、和最佳时间的差距、推荐难度。" loading="lazy" data-zoom><figcaption>结算：你的用时、和最佳时间的差距、推荐难度。</figcaption></figure><figure style="--ar:1.772" class="shot "><img decoding="async" src="m/c_011.jpg" width="900" height="508" alt="紧接着的难度选择，推荐项已经根据成绩选好。" loading="lazy" data-zoom><figcaption>紧接着的难度选择，推荐项已经根据成绩选好。</figcaption></figure></div></div></section><section class="ss"><header class="ss-h"><span class="sn">2.5</span><h4 class="ss-t">这间训练室，是下一关的预演</h4><p class="sg">安全的训练和危险的实战，形成对照；它也是整个序章的第一个情绪出口。</p></header><div class="ss-body"><p>功能上，CQB 是整个训练关的最后一环，验证前面所有的教学。叙事上，这张训练地图模拟的就是下一关的货轮：真正行动之前先演练一遍，投掷物、枪械、快速反应的测试都带着临场感。可以反复挑战的训练，也成了“安全”和“危险”的对照，为下一关做铺垫。</p>
+<p>它同时是一个情绪出口。前面每个教官、普莱斯本人对你的不屑，都在这里有了回应的机会。从被贬低到被认可，玩家的不服输，让他开始融入 141。为了刷更好的成绩反复重来，几乎是每个 COD4 玩家在训练营都干过的事。</p>
+<figure class="shot "><img decoding="async" src="m/c_price_brief.jpg" width="848" height="478" alt="训练结束。普莱斯：「绅士们，货船任务的许可下来了。做好准备，凌晨 2 点起飞。解散。」" loading="lazy" data-zoom><figcaption>训练结束。普莱斯：「绅士们，货船任务的许可下来了。做好准备，凌晨 2 点起飞。解散。」</figcaption></figure></div></section></div>
+</div></details>
+<details class="br" id="cod4-b03"><summary><span class="no">03</span><span class="ttl">阶段三 · 货轮突袭：机制应用</span><span class="gist">强制跟随本来是一种限制，放进军队里，就成了“服从命令”，反而加强了真实感。</span><span class="sthumb"><img decoding="async" src="m/c_013.jpg" width="900" height="508" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+
+<div class="subs flat"><section class="ss"><header class="ss-h"><span class="sn">3.1</span><h4 class="ss-t">简报，然后是暴风雨里的雪茄</h4><p class="sg">不用文字介绍普莱斯：一个道具、一个待机动作就够了。</p></header><div class="ss-body"><p>依旧是加载时的任务简报，播完无缝切进游戏。COD 每一关的简报都有一个记忆点：序章是“好消息和坏消息”，这一关是“不留活口”。</p>
+<p>开场第一个画面：电闪雷鸣的夜晚，主角坐在直升机里，对面是普莱斯。他在暴风雨里点着雪茄，脚下就是目标货轮。</p>
+<p>“狂风暴雨的机舱”和“安稳燃烧的雪茄”形成强烈的视觉冲突。不需要背景故事，一个美术道具、一个待机动画，就交代了这是一个身经百战、绝对从容的长官。弱化文本，用演出和画面让玩家把注意力放在游戏里。</p>
+<div class="gallery jf"><figure style="--ar:1.772" class="shot "><img decoding="async" src="m/c_013.jpg" width="900" height="508" alt="货轮关的简报。" loading="lazy" data-zoom><figcaption>货轮关的简报。</figcaption></figure><figure style="--ar:1.773" class="shot "><img decoding="async" src="m/c_cigar.jpg" width="1000" height="564" alt="暴风雨里叼着雪茄的普莱斯。" loading="lazy" data-zoom><figcaption>暴风雨里叼着雪茄的普莱斯。</figcaption></figure></div></div></section><section class="ss"><header class="ss-h"><span class="sn">3.2</span><h4 class="ss-t">戴上面罩，画面四周变暗</h4><p class="sg">一圈黑边模拟面罩里的视野，代入感直接拉满。</p></header><div class="ss-body"><p>机降之后戴上面罩，画面四周出现黑边，模拟从面罩里往外看。这是成本很低的处理，但玩家会立刻意识到“这次不是训练了”。</p>
+<p>和训练关里普莱斯“没戴面罩”呼应：辨识度在这里继续起作用，混乱中玩家总能一眼认出谁是他。</p>
+<figure class="shot "><img decoding="async" src="m/c_015.jpg" width="900" height="508" alt="四周的暗角，是面罩的边缘。" loading="lazy" data-zoom><figcaption>四周的暗角，是面罩的边缘。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">3.3</span><h4 class="ss-t">强制跟随 = 服从命令</h4><p class="sg">队友就位才开门，喊了 go 才进。限制自由，换来节奏和战友情。</p></header><div class="ss-body"><p>进入货轮后，系统锁定“跟随普莱斯小队”的状态。推进过程中队友一直在说话：自由开火、清理干净、楼梯安全、跟着我。普莱斯说“清理干净，继续往前”，这既是“这片区域的敌人已经清空”的提示，也在塑造他和这支小队。</p>
+<p>开门时，队友站好位才会触发开门动画；要等到“go go go”，才能进门行动。</p>
+<p>这是线性游戏强引导的体现，好处是能很好地控制节奏，便于演出和后面的流程。放在 COD4 的世界观里，“下级服从上级的命令”正好和强引导结合在一起：限制没有让人难受，反而变成了真实战场的体验，战友情也在一次次“等你就位”里建立起来。</p>
+<figure class="shot "><img decoding="async" src="m/c_stack.jpg" width="1266" height="714" alt="货轮舱门前：队友就位之后，门才会打开。" loading="lazy" data-zoom><figcaption>货轮舱门前：队友就位之后，门才会打开。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">3.4</span><h4 class="ss-t">变奏：呼叫直升机扫射甲板</h4><p class="sg">敌人太多处理不了时，让演出来解决，难度曲线有了起伏，节奏也不单调。</p></header><div class="ss-body"><p>推进不可能一路顺利。小队到达甲板后，潜入变成了常规作战，敌人数量变多、处理不过来。这时普莱斯呼叫在旁边待命的武装直升机，一轮扫射解决危机。</p>
+<p>玩家的视角在掩体后面，看着机枪的弹道扫过窗户，然后一句“清理干净，继续推进”。画面的张力加上对话，战场氛围一下就起来了。</p>
+<p>这一段同时做了三件事：提高难度曲线；引出演出；避免一路清走廊的节奏太单一。能这样设计，也得益于前面“强跟随”的锁定：玩家在哪里、看向哪里，都在设计之内。</p>
+<figure class="shot "><img decoding="async" src="m/c_heli.jpg" width="1266" height="714" alt="甲板上空的直升机，探照灯从头顶打下来。" loading="lazy" data-zoom><figcaption>甲板上空的直升机，探照灯从头顶打下来。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">3.5</span><h4 class="ss-t">最终破门：躲在队友身后才是最优解</h4><p class="sg">关卡的“Boss 房”。在最高难度下，新兵不开枪、跟着队友走，反而最稳。</p></header><div class="ss-body"><p>最后一场大战前，小队在门前集合，队友一个个报到（1 号到达，2 号到达），AI 扔出闪光弹，玩家再突入清剿。训练关里学的破门和闪光弹，在这里完整地用了一次。</p>
+<p>这是线性关卡的最后一环，要把氛围推上去，又不能破坏难度曲线。答案是“强绑定的队友 = 强力的队友”：前面一直在跟随，玩家已经接受了队友很强这个设定。</p>
+<p>在最高难度下，不开枪、少开枪、躲在队友后面跟着走，才是通关的最优解。这正好和“初上战场的新人”这个身份对上了。而难度的问题，已经在训练关的 CQB 推荐里提前解决了一部分。</p>
+<figure class="shot "><img decoding="async" src="m/c_018.jpg" width="900" height="508" alt="舱门前集合，等待破门。" loading="lazy" data-zoom><figcaption>舱门前集合，等待破门。</figcaption></figure></div></section></div>
+</div></details>
+<details class="br" id="cod4-b04"><summary><span class="no">04</span><span class="ttl">阶段四 · 沉没逃生：机制剥夺与高潮演出</span><span class="gist">收走玩家刚学会的一切。突击手变成逃命的人，普莱斯从战友变成带路的人。</span><span class="sthumb"><img decoding="async" src="m/c_leaving.jpg" width="1000" height="564" alt="" loading="lazy"></span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+
+<div class="subs flat"><section class="ss"><header class="ss-h"><span class="sn">4.1</span><h4 class="ss-t">情绪拐点：We are leaving</h4><p class="sg">拿到文件，敌机来袭，船舱爆炸。一只伸过来的手，一句很短的台词。</p></header><div class="ss-body"><ol class="beats"><li><b>拿到文件</b><span>主角在集装箱里拿到目标文件。</span></li><li><b>警告</b><span>耳麦里传来附近有敌机接近，背景音乐急促起来，命令马上撤离。</span></li><li><b>撤离</b><span>队友带着主角往外走。因为一路都在被引导，玩家这时会本能地跟上。</span></li><li><b>爆炸</b><span>刚走出几米，耳麦里喊“他们开火了，快走”。话音刚落，船舱爆炸、开始漏水，主角被震倒。</span></li><li><b>倒地</b><span>视角躺着往上看，画面震动，出现濒死的残血状态。一个队友爬起来看了你一眼，离开画面。</span></li><li><b>拉起</b><span>画面回正。没戴面罩的普莱斯向你伸手，把你拉起来，冲你吼：「We are leaving!」</span></li></ol>
+<p>台词不长，配合爆炸和画面震动，非常震撼。这是整个关卡的情绪拐点：全屏震动和强制倒地，把玩家从“尽在掌握的突击手”一下打成“无力的逃生者”。为了避免线性游戏流程单一，加入反转和突发事件是最有效的手段之一，用得合理，冲击力会加深玩家和这个世界的联系。</p>
+<figure class="shot "><img decoding="async" src="m/c_leaving.jpg" width="1000" height="564" alt=""We are leaving!"" loading="lazy" data-zoom><figcaption>"We are leaving!"</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">4.2</span><h4 class="ss-t">四个 debuff：一次性收走所有能力</h4><p class="sg">不能开火、视线受阻、被水拖慢、看不见的倒计时。</p></header><div class="ss-body"><ol class="beats"><li><b>剥夺武器系统</b><span>不能开火。前面一直依赖的瞄准射击玩法，突然没有了。</span></li><li><b>切换濒死受击的视觉</b><span>视线受阻，画面震动，满屏的血。</span></li><li><b>增加障碍、施加水流阻力</b><span>冲过漏水的窟窿时被水冲击，移动速度被强制降低。</span></li><li><b>启动隐藏倒计时</b><span>玩家看不到计时器，但能感觉到船在沉。</span></li></ol>
+<p>玩法从“突击”变成“逃离”，是一次极端的反转。受伤状态的 HUD 一直保持，形成视觉压迫；场景被破坏，能走的路越来越少；一路不断提示船在沉。整体就是要塑造压抑的氛围。对把控节奏的线性游戏来说，这样的起伏是必要的。</p>
+<figure class="shot "><img decoding="async" src="m/c_019.jpg" width="770" height="434" alt="眩晕、模糊、倾斜的船舱。" loading="lazy" data-zoom><figcaption>眩晕、模糊、倾斜的船舱。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">4.3</span><h4 class="ss-t">普莱斯从战友变成导航</h4><p class="sg">耳麦里的“往左往左，往右出门”，代替了所有的路线提示。</p></header><div class="ss-body"><p>主角没有武器，满屏重伤沾血，跟着拉他起来的普莱斯一起逃。队友在前面大喊：往左往左，往右出门，往右出门。逃离的节奏其实就是跟随队友的速度。</p>
+<p>昏暗的船舱、重伤的视角、没有武器时的奔跑速度、漏水的区域、队友的大吼，跑出船舱，外面是暴雨。氛围在这里推到了顶点。</p>
+<p>队友的功能从“战斗协同者”切换成了“导航指引者”。焦急的配音带着玩家在混乱的地图里找出路，玩家对他的依赖感就在这一路上建立起来。</p>
+<figure class="shot "><img decoding="async" src="m/c_021.jpg" width="900" height="508" alt="漏水的走廊，前面是带路的队友。" loading="lazy" data-zoom><figcaption>漏水的走廊，前面是带路的队友。</figcaption></figure></div></section><section class="ss"><header class="ss-h"><span class="sn">4.4</span><h4 class="ss-t">最后一跳：生死判定节点</h4><p class="sg">直升机越飞越远，一个按键决定掉进海里还是活下来。</p></header><div class="ss-body"><p>跑到甲板，听到“右转”，转角处直升机出现，打开后舱门。风雨里队友依次跳上飞机，主角在最后。直升机离甲板越来越远，画面上出现按键提示。</p>
+<div class="table" tabindex="0"><table><thead><tr><th>分支</th><th>操作</th><th>结果</th></tr></thead><tbody><tr><td class="k">A</td><td>没有及时按下跳跃</td><td>坠入大海，Game Over，读取检查点</td></tr><tr><td class="k">B</td><td>及时按下跳跃</td><td>跳上飞机，但趴在后舱斜坡上开始往下滑，进入下一段演出</td></tr></tbody></table></div>
+<p>死里逃生之后又一次遇险，在机舱边挣扎，再一次反转。强演出给玩家很大的情绪价值。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">4.5</span><h4 class="ss-t">他扔掉了自己的枪</h4><p class="sg">在 FPS 里枪就是士兵的命。一个嘲讽过你的长官，为你扔掉了它。</p></header><div class="ss-body"><p>主角跳上飞机后，趴在后舱湿滑的斜坡上，用力往上扒也止不住地往下滑。先上飞机的队友都背对着你。在最绝望的时候，普莱斯发现了你，直接扔掉手里的主武器，用双手抓住正在滑落的主角：「Got you!」</p>
+<p>被拉上来的主角坐在机舱里，看着货轮在暴雨中慢慢下沉。游戏 Logo 出现：使命召唤：现代战争。</p>
+<p>“扔掉武器”这个动作放在战争题材里是反差的。镜头正中央，一个起初嘲讽你名字的长官，为了拉住你扔掉了枪。至此，两人从“上下级”变成了“生死之交”。用这个反差来做最后一个情绪点，比直接说明要高级得多，也更贴合已经进入心流的玩家。</p>
+<div class="gallery jf"><figure style="--ar:1.773" class="shot "><img decoding="async" src="m/c_cabin.jpg" width="1266" height="714" alt="被拉上直升机之后，红光里的机舱。" loading="lazy" data-zoom><figcaption>被拉上直升机之后，红光里的机舱。</figcaption></figure><figure style="--ar:1.773" class="shot "><img decoding="async" src="m/c_logo.jpg" width="1266" height="714" alt="货轮沉没，游戏 Logo 出现。" loading="lazy" data-zoom><figcaption>货轮沉没，游戏 Logo 出现。</figcaption></figure></div></div></section></div>
+</div></details>
+<details class="br" id="cod4-b05"><summary><span class="no">05</span><span class="ttl">四个角色塑造的高光</span><span class="gist">一句台词、一根雪茄、一声吼、一把扔掉的枪。</span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+<div class="table" tabindex="0"><table><thead><tr><th>高光</th><th>设计手段</th><th>立住了什么</th></tr></thead><tbody><tr><td>盖兹：「换手枪永远比换弹匣快」</td><td>语音指令 + 输入校验，代替弹窗教学</td><td>副武器的战术价值；“老练的教官”人设</td></tr><tr><td class="k">普莱斯：初见与雪茄</td><td>视觉反差：众人戴面罩他不戴；暴风雨里安稳燃烧的雪茄</td><td>阶级地位；身经百战、绝对从容</td></tr><tr><td>「We are leaving!」</td><td>全屏震动、强制倒地，节奏突变</td><td>普莱斯从战斗伙伴变成带路的人，玩家开始依赖他</td></tr><tr><td class="k">扔枪，「Got you!」</td><td>关键物件剥夺：主武器被主动扔掉</td><td>从“上下级”到“生死之交”，情感闭环</td></tr></tbody></table></div>
+<p>HUD 少了，台词和肢体动作就承担了塑造人物的全部工作。四个高光里有三个是动作，只有一个是“教学台词”，而这句台词同时也在教学。</p>
+</div></details>
+<details class="br pick-br" id="cod4-b06" open data-quiet><summary><span class="no">06</span><span class="ttl"><em class="pick">推荐先看</em>不足与我的优化方案</span><span class="gist">逃生段情绪满分，但容错太低：走慢两步或拐错一个舱门就直接溺水暴毙。我的改法是在底舱水密门节点加一条“5 米锅炉房涉水汇合支路”。</span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+
+<div class="subs flat"><section class="ss"><header class="ss-h"><span class="sn">6.1</span><h4 class="ss-t">问题诊断：容错不足，背板感打断逃生心流</h4><p class="sg">线性的长处，同时也是它的短处。</p></header><div class="ss-body"><p>整条任务线从紧凑程度、情绪爆发到人物塑造，都没有明显的短板。但为了保证演出节奏和叙事强度，货轮逃生段采用了极其严苛的“单轨跟随判定”——玩家一旦在底舱漏水走廊比 AI 队友慢了 2 秒以上，或者在昏暗积水中拐错一个舱门，就会立刻触发强制溺水死亡并读档重来。第一次玩是紧张，连死两次就会暴露底层脚本的机械感。</p></div></section><section class="ss"><header class="ss-h"><span class="sn">6.2</span><h4 class="ss-t">具体改造方案：底舱第二道水密门「双通道 6 秒汇合」设计</h4><p class="sg">不改主线演出轴，只加一个 5 米长的侧边锅炉格间，用危机事件代替直接 Game Over。</p></header><div class="ss-body"><p>我针对最容易卡死新手的<b>“船体倾斜 15°、底舱第二道水密门被水流冲垮”</b>节点，设计了一套低成本的双通道汇合方案：</p>
+<div class="table" tabindex="0"><table><thead><tr><th>路线分支</th><th>触发条件</th><th>空间动线与无 UI 引导细节</th><th>汇合点与体验收益</th></tr></thead><tbody><tr><td><b>A 路（主路·紧跟普莱斯）</b></td><td>玩家在爆炸后 2 秒内紧贴普莱斯通过水密门</td><td>沿原版主走廊直冲左舷楼梯；耳麦保持普莱斯口令指引</td><td>直接冲上左舷楼梯间</td></tr><tr><td><b>B 路（容错支路·落后 2–4 秒触发）</b></td><td>玩家因视线模糊或水流减速落后 2–4 秒，未能在水密门关闭前通过</td><td>头顶蒸汽管道砸落封死正门（避免玩家贴门傻等溺水），同时气浪震开右侧<b>锅炉房侧门</b>；门内用<b>红色警报灯频闪 + 高压蒸汽喷射声</b>做强视听引导，玩家涉水钻过一段 5 米长的侧边检修格间</td><td>从同一座左舷楼梯的<b>半层平台</b>翻出，正好接上普莱斯在楼梯口伸手拉一把的过场，<b>6 秒内与主线无缝汇合</b></td></tr></tbody></table></div></div></section><section class="ss"><header class="ss-h"><span class="sn">6.3</span><h4 class="ss-t">改法评估：保住情绪峰值，严控开发成本</h4><p class="sg">手忙脚乱地钻旁路逃生，本身就符合“刚上战场的新兵”人设。</p></header><div class="ss-body"><ul class="plain"><li><b>体验层面</b>：把“走慢两步直接弹回检查点”的挫败感，转化成了“主路塌方、我靠本能钻进旁路死里逃生”的临场惊险感，反而更贴合“肥皂”作为新兵手忙脚乱的真实处境。</li><li><b>工程成本</b>：不改动前后任何一段过场动画和配音时间轴，仅在底舱主走廊外侧扩充一个 5 米 × 3 米的锅炉房网格并复用现成蒸汽/红光特效，开发成本极低。</li></ul></div></section></div>
+</div></details>
+<details class="br" id="cod4-b07"><summary><span class="no">07</span><span class="ttl">总结与方法论沉淀</span><span class="gist">线性的优势不是强引导本身，而是借强引导，精确控制玩家的注意力和情绪节奏。</span><span class="chev" aria-hidden="true"></span></summary><div class="br-body">
+<p>这两关没有把“教学”和“正式内容”割开，而是借军事训练、队友引导、环境演出、强节奏推进和中途变奏，把基础机制的学习嵌进了叙事里。玩家在很短的时间里学会了移动、射击、投掷、突入、逃生，也同时认识了关键角色、任务氛围和世界基调。</p>
+<h4>情绪线</h4>
+<ol class="rules"><li>身份压制：被嘲笑，想证明自己</li><li>能力验证：CQB 计时，情绪出口</li><li>关系转化：被认可，成为一员</li><li>极端事件：濒死，被拉起</li><li>情绪收束：We are leaving / Got you</li></ol>
+<h4>方法论沉淀：去 UI 化引导成立的三个前提与跨品类迁移边界</h4>
+<p>拆解完《COD4》序章，我进一步提炼出“去 UI 化引导”之所以成立的三个底层前提，以及把它迁移到非单行道品类时的解法：</p>
+<ol class="beats"><li><b>视野收束（FOV Funneling）</b><span>货轮走廊与机舱门的物理宽度限制了玩家视角发散，保证关键演出必然落在屏幕中央；</span></li><li><b>听觉锚点（Audio Anchoring）</b><span>教官与普莱斯的口令永远比视觉爆炸快 0.5 秒响起，先用声音拽过玩家注意力，再用动作承接；</span></li><li><b>跨品类迁移解法</b><span>如果搬到开放箱庭或多人合作地图中，没有单行道走廊替你锁死视角，就不能照搬纯语音引导，而必须改用<b>“冷暖色温反差（如暗场里的暖色营火/信标）+ 伙伴/NPC 的位移趋向”</b>来替代 UI 箭头——这也是我在《聚光灯：一起离开》里用“受光开花轨迹 + 接应球朝向”做无文字引导的直接来源。</span></li></ol>
+</div></details>
+</div></div>
+        <nav class="next-bd" aria-label="下一份"><a class="nb next more-link" href="pragmata.html"><span class="nb-txt"><small>下一份 · 核心拆解 2 / 3</small><b>《Pragmata》· 战斗拆解</b><em>7 个分支 · 通读约 8 分钟</em></span><i aria-hidden="true">→</i></a></nav>
+      </div>
+      <aside class="rail" aria-label="本节目录"><p class="rail-h">本节目录</p><ol><li><a href="#cod4-b00" data-rail="cod4-b00"><i>00</i><span>为什么拆这两关</span></a></li><li><a href="#cod4-b01" data-rail="cod4-b01"><i>01</i><span>阶段一 · 营地教学：基础机制校验</span></a></li><li><a href="#cod4-b02" data-rail="cod4-b02"><i>02</i><span>阶段二 · CQB 计时考核：核心战斗验证</span></a></li><li><a href="#cod4-b03" data-rail="cod4-b03"><i>03</i><span>阶段三 · 货轮突袭：机制应用</span></a></li><li><a href="#cod4-b04" data-rail="cod4-b04"><i>04</i><span>阶段四 · 沉没逃生：机制剥夺与高潮演出</span></a></li><li><a href="#cod4-b05" data-rail="cod4-b05"><i>05</i><span>四个角色塑造的高光</span></a></li><li><a href="#cod4-b06" data-rail="cod4-b06"><i>06</i><span>不足与我的优化方案</span></a></li><li><a href="#cod4-b07" data-rail="cod4-b07"><i>07</i><span>总结与方法论沉淀</span></a></li></ol></aside>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="credit">《猎杀实验》体素版的代码基本由 AI（Claude、Codex）写，概念图、三维底模和部分音效由 AI 生成；UE5 原型的蓝图、界面与关卡由 AI（Claude）协作实现，模型、材质和音效由 AI 工具生成；《聚光灯》的程序由 AI（Codex）实现，插画、纹理和宣传图由 AI 生成，音乐和音效由程序合成。玩法、规则和每一版留什么、改什么，是我定的。《使命召唤 4》《Pragmata》《Metroid》等游戏的截图版权归各自所有者，仅用于分析。</p>
+    <span>王梓潮 · 游戏策划作品集 · 2026</span>
+    <span class="f-mail">联系：<a href="mailto:969963760@qq.com">969963760@qq.com</a><button type="button" class="copy" data-copy="969963760@qq.com">复制邮箱</button></span>
+    <span><a href="index.html#works">作品</a> · <a href="index.html#breakdowns">拆解与方案</a> · <a href="about.html">关于我</a> · <a href="#top">回到顶部 ↑</a></span>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script src="assets/docs.js"></script>
+</body>
+</html>
